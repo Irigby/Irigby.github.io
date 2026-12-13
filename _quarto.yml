@@ -5,6 +5,8 @@ project:
 website:
   title: "Ishmeala Rigby"
   navbar:
+    background: primary
+    search: true
     left:
       - href: index.qmd
         text: Home
