@@ -1,17 +1,14 @@
 ---
 title: "Ishmeala Rigby"
+subtitle: "Doctoral Student - DrPH | University of the West Indies"
 about:
   template: trestles
-  image: Images/headshot2.png
+  image: Images/headshot1.jpg
   links:
     - icon: github
       text: Github
       href: https://github.com/Irigby
 ---
-
-*Doctoral Student - DrPH*
-
-University of the West Indies
 
 ## Education
 
@@ -20,3 +17,7 @@ Doctor of Public Health \| University of the West Indies \| Current
 Msc Public Health \| Brighton and Sussex Medical School \| 2020
 
 Bsc Biomedical Science \| University of Sussex \| 2019
+
+## Professional Development
+
+## Work Experience
