@@ -3,17 +3,21 @@ project:
   output-dir: docs
 
 website:
-  title: "Portfolio"
+  title: "Ishmeala Rigby"
   navbar:
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
+      - href: about.qmd
+        text: About Me
+      - href: Projects.qmd
+        text: Projects 
+        
 
 format:
   html:
     theme:
-      - cosmo
+      - litera
       - brand
     css: styles.css
     toc: true

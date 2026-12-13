@@ -1,10 +1,8 @@
-------------------------------------------------------------------------
-
 ---
 title: "Ishmeala Rigby"
 about:
   template: jolla
-  image: images/headshot1.jpg
+  image: Images/headshot2.jpg
   links:
     - icon: github
       text: Github
