@@ -1,13 +1,24 @@
----
+------------------------------------------------------------------------
 
 ---
-title: "Portfolio"
+title: "Ishmeala Rigby"
+about:
+  template: jolla
+  image: images/headshot1.jpg
+  links:
+    - icon: github
+      text: Github
+      href: https://github.com/Irigby
 ---
 
-This is a Quarto website.
+*Doctoral Student - DrPH*
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+University of the West Indies
 
-```{r}
-1 + 1
-```
+## Education
+
+Doctor of Public Health \| University of the West Indies \| Current
+
+Msc Public Health \| Brighton and Sussex Medical School \| 2020
+
+Bsc Biomedical Science \| University of Sussex \| 2019
